@@ -8,7 +8,7 @@
 * Cơ sở dữ liệu đẩy những thay đổi này thẳng dến ứng dụng giúp làm giàm giảm thời gian thiết kế ứng dụng
 ## Cấu trúc của RethinkDB
 * Database -> table -> Document
-
+![1](https://github.com/NOSQL-2017/seminar-lp-340-415-seminar-nosql/blob/master/picture/pic2.png)
 
 ## Điểm khác biệt giữa RethinkDB và MongoDb
 * RethinkDB hỗ trợ truy vấn lồng và kết bảng
