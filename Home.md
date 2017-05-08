@@ -28,5 +28,15 @@ r.table('users').pluck('first_name').distinct().count()
 * Changefeeds cập nhật những thông báo thay đổi của câu truy vấn cơ sở dữ liệu
 ````
 r.table("users").changes()
+//theo dõi thay đổi trên bảng user
 ````
+* changes() trả về cursor đã bị thay đổi
+xem demo để hiểu rõ hơn
 
+## Sharding && replication
+* Rethink được thiết kế cho cluster và để dễ dàng scale
+* Để thêm server vào cluster chỉ cần thêm "join" option
+````
+rethinkdb --bind all --join db2:29015
+````
+* Có thể sharding và replication theo từng bảng 
