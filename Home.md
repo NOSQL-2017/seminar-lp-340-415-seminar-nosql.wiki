@@ -14,8 +14,10 @@
 * RethinkDB hỗ trợ truy vấn lồng và kết bảng
 * MongoDB không hỗ trợ thông báo thay đổi của cơ sở dữ liệu
 ## ReQl
+![1](https://github.com/NOSQL-2017/seminar-lp-340-415-seminar-nosql/blob/master/picture/pic3.png)
 * ReQl là ngôn ngữ truy vấn của RethinkDb 
 * ReQl rất tiện dụng để xử lý những document dạng Json 
+![1](https://github.com/NOSQL-2017/seminar-lp-340-415-seminar-nosql/blob/master/picture/pic1.png)
 * ReQl được nhúng trong ngôn ngữ lập trình bằng cách gọi hàm, thay vì phải viết câu truy vấn chuỗi string hay tạo các object Json để truy vấn
 * Câu truy vấn của ReQl có thể nối với nhau bằng dấu "."
 ````
@@ -39,4 +41,8 @@ xem demo để hiểu rõ hơn
 ````
 rethinkdb --bind all --join db2:29015
 ````
+![1](https://github.com/NOSQL-2017/seminar-lp-340-415-seminar-nosql/blob/master/picture/pic4.png)
+
 * Có thể sharding và replication theo từng bảng 
+
+![1](https://github.com/NOSQL-2017/seminar-lp-340-415-seminar-nosql/blob/master/picture/pic5.png)
