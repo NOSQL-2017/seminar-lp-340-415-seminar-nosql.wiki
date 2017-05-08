@@ -24,4 +24,9 @@ r.table('users').pluck('first_name').distinct().count()
 ````
 * tất cả những truy vấn của ReQl thực hiện trên server
 
+## Changefeeds
+* Changefeeds cập nhật những thông báo thay đổi của câu truy vấn cơ sở dữ liệu
+````
+r.table("users").changes()
+````
 
